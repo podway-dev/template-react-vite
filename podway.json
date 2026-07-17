@@ -1,0 +1,6 @@
+{
+  "name": "React + Vite",
+  "description": "A React SPA built with Vite, served via nginx on Podway",
+  "port": 8080,
+  "env": []
+}
